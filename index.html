@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M. Manoj Kumar Reddy - E-Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #f9f9fb;
+      color: #333;
+      line-height: 1.7;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(90deg, #4facfe, #00f2fe);
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+      clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+    }
+    header h1 {
+      font-size: 2.8rem;
+      letter-spacing: 1.5px;
+    }
+    header p {
+      font-size: 1.3rem;
+      margin-top: 0.5rem;
+    }
+    .profile-pic {
+      display: flex;
+      justify-content: center;
+      margin-top: 1.5rem;
+    }
+    .profile-pic img {
+      border-radius: 50%;
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border: 5px solid white;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .profile-pic img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+    section {
+      max-width: 950px;
+      margin: 2.5rem auto;
+      background: white;
+      padding: 2.5rem;
+      border-radius: 16px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+      transform: translateY(0);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+    }
+    h2 {
+      color: #4facfe;
+      margin-bottom: 1.2rem;
+      padding-bottom: 0.5rem;
+      border-left: 5px solid #00f2fe;
+      padding-left: 0.7rem;
+      font-size: 1.8rem;
+    }
+    ul li {
+      margin-bottom: 0.7rem;
+      padding-left: 1rem;
+      position: relative;
+    }
+    ul li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #4facfe;
+    }
+    a {
+      color: #4facfe;
+      text-decoration: none;
+      transition: border-bottom 0.3s ease;
+    }
+    a:hover {
+      border-bottom: 2px solid #00f2fe;
+    }
+    footer {
+      text-align: center;
+      padding: 1.2rem;
+      background: #eee;
+      margin-top: auto;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>M. Manoj Kumar Reddy</h1>
+    <p>React Developer | Student at IIIT Sri City</p>
+    <div class="profile-pic">
+      <img src="profile.jpg" alt="Profile Picture">
+    </div>
+  </header>
+
+  <section>
+    <h2>Personal Information</h2>
+    <p><strong>Email:</strong> manoj100606@gmail.com</p>
+    <p><strong>Phone:</strong> 9014184756</p>
+    <p><strong>Location:</strong> Kadapa, Andhra Pradesh</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <ul>
+      <li><strong>Indian Institute of Information Technology Sri City</strong>, B.Tech (2023–2027) – GPA: 8/10</li>
+      <li><strong>Narayana College</strong>, High School (2021–2023) – 87%</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li>React Development</li>
+      <li>JavaScript, HTML, CSS</li>
+      <li>Problem Solving</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul>
+      <li>Certified React Developer – 2025</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Work Experience / Projects</h2>
+    <ul>
+      <li>Portfolio Website – A personal website showcasing my skills and achievements (2025)</li>
+      <li>React To-Do App – A task management application built using React (2025)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Reflections / Personal Statement</h2>
+    <p>I am a passionate learner and aspiring software developer currently pursuing my B.Tech at IIIT Sri City. I aim to build impactful web applications and grow as a full-stack developer.</p>
+  </section>
+
+  <section>
+    <h2>Samples of Work</h2>
+    <ul>
+      <li><a href="#">GitHub Repository Link</a></li>
+      <li><a href="#">Live Demo of React To-Do App</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Extracurricular & Volunteering</h2>
+    <p>Active participant in college coding clubs and community hackathons.</p>
+  </section>
+
+  <section>
+    <h2>Resume & References</h2>
+    <p><a href="#">Download My Resume (PDF)</a></p>
+    <p>References available upon request.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact / Links</h2>
+    <p>Email: <a href="mailto:manoj100606@gmail.com">manoj100606@gmail.com</a></p>
+    <p>Phone: 9014184756</p>
+    <p>Location: Kadapa, Andhra Pradesh</p>
+    <p>GitHub: <a href="#">github.com/manoj</a></p>
+    <p>LinkedIn: <a href="#">linkedin.com/in/manoj</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 M. Manoj Kumar Reddy. All Rights Reserved.
+  </footer>
+</body>
+</html>
